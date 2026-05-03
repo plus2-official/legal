@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legal — Plus2</title>
+<meta name="description" content="Plus2 legal documents. Privacy Policy and Terms of Service.">
+<style>
+  :root {
+    --ink: #0F172A;
+    --muted: #64748B;
+    --accent: #2563EB;
+    --bg: #FFFFFF;
+    --card: #F8FAFC;
+    --border: #E2E8F0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .wrap {
+    max-width: 540px;
+    width: 100%;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+  }
+  .lead {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 32px;
+  }
+  .docs {
+    display: grid;
+    gap: 12px;
+  }
+  .doc {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 22px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--ink);
+    transition: all 0.15s ease;
+  }
+  .doc:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+  .doc-title {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+  .doc-desc {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .arrow {
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: 300;
+  }
+  footer {
+    margin-top: 48px;
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">Plus2 · Plustwo Technologies Pvt. Ltd.</div>
+  <h1>Legal</h1>
+  <p class="lead">Plus2 is a free, AI-powered student guidance platform built for students who have completed SEE in Nepal. These documents explain what we do with your data and the agreement between you and us.</p>
+
+  <div class="docs">
+    <a href="privacy.html" class="doc">
+      <div>
+        <div class="doc-title">Privacy Policy</div>
+        <div class="doc-desc">What we collect, how we use it, what we don't do</div>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a href="terms.html" class="doc">
+      <div>
+        <div class="doc-title">Terms of Service</div>
+        <div class="doc-desc">The agreement between you and Plus2</div>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+  </div>
+
+  <footer>Plus2 — Built by students. For students.</footer>
+
+</div>
+</body>
+</html>
